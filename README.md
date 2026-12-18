@@ -1,4 +1,4 @@
-# q-entropy
+# Q-Entropy
 
 **Transparent, pre-flight entropy diagnostics for post-quantum cryptography pipelines.**
 
@@ -17,7 +17,7 @@ Teams migrating to post-quantum algorithms (such as ML-KEM, ML-DSA, and SLH-DSA)
 
 ## Core Concept: Diagnostic Diffs
 
-Instead of returning a single opaque `PASS`/`FAIL`, `q-entropy` emphasizes **paired raw-versus-conditioned diagnostic diffs**:
+Instead of returning a single opaque `PASS`/`FAIL`, `Q-Entropy` emphasizes **paired raw-versus-conditioned diagnostic diffs**:
 
 1. Measure the **raw** entropy stream directly from the source.
 2. Measure the **conditioned** stream after post-processing.
