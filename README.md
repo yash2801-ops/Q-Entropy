@@ -9,11 +9,11 @@
 
 ---
 
-## Why `q-entropy`?
+## Why `Q-Entropy`?
 
 Teams migrating to post-quantum algorithms (such as ML-KEM, ML-DSA, and SLH-DSA) often treat upstream randomness as a black box. Cryptographic conditioning (like SHA-256) or cloud VM defaults can easily **mask** a failing hardware/QRNG source, making a degraded stream look healthy on the surface while reducing real unpredictability.
 
-`q-entropy` shifts entropy hygiene from an opaque, lab-only afterthought into a lightweight, inspectable pre-flight check that catches problems early—without requiring a formal testing lab.
+`Q-Entropy` shifts entropy hygiene from an opaque, lab-only afterthought into a lightweight, inspectable pre-flight check that catches problems early—without requiring a formal testing lab.
 
 ## Core Concept: Diagnostic Diffs
 
